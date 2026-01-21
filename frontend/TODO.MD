@@ -1,0 +1,1 @@
+[] buat tombol logout yang menghapus access_token di localstorage dan melakukan redirect ke route /
